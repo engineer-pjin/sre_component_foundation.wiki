@@ -1,4 +1,6 @@
 Welcome to the sre_component_foundation wiki!
 
 
-* [test](www.naver.com)  
+* [test](test)  
+* [test2](http://naver.com)
+[test3](http://naver.com)
